@@ -1,177 +1,306 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Heer Beauty Place | Bridal Makeup & Parlour - Genji, Dungarpur</title>
+    <title>Heer Beauty Place | Certified Bridal Makeup, Hair Spa, Keratin & Nail Art - Genji, Dungarpur 314404</title>
+    <link href="https://googleapis.com" rel="stylesheet">
     <script>
-        // 1. नीचे 91XXXXXXXXXX की जगह अपना 10 अंकों का WhatsApp नंबर लिखें (जैसे: 919876543210)
-        const WHATSAPP_NUMBER = "919079782825;
-        
-        // 2. नीचे अपनी Instagram ID का यूज़रनेम लिखें (जैसे: heer_beauty_place)
+        const WHATSAPP_NUMBER = "919079782825";
         const INSTAGRAM_USERNAME = "heer_beauty_place";
     </script>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-        body { background-color: #fff9fb; color: #333; line-height: 1.6; }
-        nav { background: #9c2355; padding: 12px 15px; text-align: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
-        nav a { color: white; text-decoration: none; margin: 0 8px; font-size: 0.9rem; font-weight: 600; }
-        header { background: linear-gradient(135deg, #b8336a, #e05a8d); color: white; text-align: center; padding: 45px 20px; }
-        header h1 { font-size: 2.1rem; margin-bottom: 8px; letter-spacing: 1px; }
-        header p { font-size: 1rem; opacity: 0.95; max-width: 600px; margin: 0 auto; }
-        .btn-group { margin-top: 22px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
-        .btn { text-decoration: none; padding: 12px 20px; border-radius: 30px; font-weight: bold; font-size: 0.95rem; display: inline-block; border: none; cursor: pointer; }
-        .btn-whatsapp { background-color: #25D366; color: white; box-shadow: 0 4px 10px rgba(0,0,0,0.15); }
-        .btn-call { background-color: white; color: #b8336a; box-shadow: 0 4px 10px rgba(0,0,0,0.15); }
-        .btn-insta { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: white; box-shadow: 0 4px 10px rgba(0,0,0,0.15); }
-        .container { max-width: 920px; margin: 30px auto; padding: 0 18px; }
-        .center-box { text-align: center; margin-bottom: 22px; }
-        .section-title { color: #b8336a; font-size: 1.55rem; border-bottom: 3px solid #f3c6d8; display: inline-block; padding-bottom: 5px; }
-        .offer-banner { background: #ffe6f0; border: 2px dashed #b8336a; border-radius: 12px; padding: 18px; text-align: center; margin-bottom: 35px; }
-        .offer-banner h3 { color: #b8336a; font-size: 1.25rem; margin-bottom: 6px; }
-        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 40px; }
-        .card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 12px rgba(184, 51, 106, 0.08); border-top: 4px solid #b8336a; }
-        .card h3 { color: #b8336a; margin-bottom: 8px; font-size: 1.15rem; }
-        .card p { font-size: 0.95rem; color: #555; }
-        .price-box { background: white; border-radius: 12px; padding: 18px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); margin-bottom: 40px; overflow-x: auto; }
-        table { width: 100%; border-collapse: collapse; }
-        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #f2dce5; }
-        th { background-color: #fce8f0; color: #b8336a; }
-        td.price { font-weight: bold; color: #b8336a; }
-        .booking-box { background: white; padding: 22px; border-radius: 12px; box-shadow: 0 4px 14px rgba(184, 51, 106, 0.1); margin-bottom: 40px; max-width: 550px; margin-left: auto; margin-right: auto; }
-        .form-group { margin-bottom: 14px; }
-        .form-group label { display: block; margin-bottom: 5px; font-weight: 600; color: #444; }
-        .form-group input, .form-group select { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; }
-        .contact-box { background: white; padding: 25px; border-radius: 12px; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
-        .contact-box p { margin: 8px 0; font-size: 1rem; }
-        footer { background: #2c1a22; color: #ddd; text-align: center; padding: 18px; margin-top: 40px; font-size: 0.9rem; }
-    </style>
-</head>
-<body>
+        :root {
+            --bg-cream: #fdf8f7;
+            --dusty-rose: #9e5865;
+            --dusty-dark: #4a252d;
+            --dusty-soft: #f5e6e8;
+            --gold: #c59b52;
+            --gold-light: #e5c687;
+            --text-dark: #361d22;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: var(--bg-cream);
+            color: var(--text-dark);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            line-height: 1.6;
+        }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
 
-    <nav>
-        <a href="#services">सेवाएं</a>
-        <a href="#prices">रेट लिस्ट</a>
-        <a href="#booking">बुकिंग करें</a>
-        <a href="#contact">पता</a>
-    </nav>
+        nav {
+            background: rgba(253, 248, 247, 0.96);
+            backdrop-filter: blur(8px);
+            padding: 14px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #ebd5d8;
+        }
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--gold);
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.25rem;
+        }
+        .brand-circle {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            border: 2px solid var(--gold);
+            background: var(--dusty-soft);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dusty-dark);
+            margin-left: 14px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
 
-    <header>
-        <h1>✨ HEER BEAUTY PLACE ✨</h1>
-        <p>Bridal HD Makeup • Hair Styling • Pre-Bridal Skincare • Saree Draping • Home Service Available</p>
-        <div class="btn-group">
-            <a id="waTop" href="#" class="btn btn-whatsapp" target="_blank">💬 WhatsApp बुकिंग</a>
-            <a id="callTop" href="#" class="btn btn-call">📞 कॉल करें</a>
-            <a id="instaTop" href="#" class="btn btn-insta" target="_blank">📸 Instagram</a>
-        </div>
-    </header>
+        .hero {
+            text-align: center;
+            padding: 45px 20px 55px;
+            background: linear-gradient(180deg, #faeff0 0%, #fdf8f7 100%);
+        }
+        .emblem-wrapper {
+            position: relative;
+            width: 230px;
+            height: 230px;
+            margin: 0 auto 28px;
+        }
+        .emblem-circle {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: radial-gradient(circle, #ffffff 45%, #f6e4e7 100%);
+            border: 3px solid var(--gold);
+            box-shadow: 0 12px 30px rgba(158, 88, 101, 0.16);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            position: relative;
+        }
+        .emblem-circle::after {
+            content: "";
+            position: absolute;
+            inset: 7px;
+            border-radius: 50%;
+            border: 1px dashed var(--gold);
+        }
+        .emblem-icon { font-size: 2.3rem; margin-bottom: 4px; }
+        .emblem-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.25rem;
+            color: var(--dusty-dark);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .emblem-sub {
+            font-size: 0.75rem;
+            color: var(--dusty-rose);
+            font-weight: 600;
+            margin-top: 4px;
+            letter-spacing: 0.5px;
+        }
+        .floating-stat-card {
+            position: absolute;
+            bottom: 8px;
+            right: -18px;
+            background: white;
+            padding: 10px 16px;
+            border-radius: 14px;
+            box-shadow: 0 8px 20px rgba(74, 37, 45, 0.15);
+            border: 1px solid #f0dce0;
+            text-align: center;
+        }
+        .floating-stat-card strong {
+            display: block;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.35rem;
+            color: var(--gold);
+            line-height: 1.1;
+        }
+        .floating-stat-card span {
+            font-size: 0.68rem;
+            font-weight: 700;
+            color: var(--dusty-dark);
+            letter-spacing: 0.8px;
+        }
+        .certified-tag {
+            color: var(--gold);
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+        .hero h1 {
+            font-size: 2.4rem;
+            color: var(--dusty-dark);
+            line-height: 1.15;
+            margin-bottom: 10px;
+        }
+        .hero h1 span {
+            color: var(--gold);
+            font-style: italic;
+            display: block;
+        }
+        .hero-sub {
+            color: var(--dusty-rose);
+            font-weight: 700;
+            font-size: 1rem;
+            margin-bottom: 14px;
+        }
+        .hero-desc {
+            max-width: 560px;
+            margin: 0 auto 24px;
+            color: #5e3b42;
+            font-size: 0.96rem;
+        }
+        .btn-gold {
+            background: linear-gradient(135deg, #c59b52, #dfb873);
+            color: white;
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 35px;
+            font-weight: 700;
+            font-size: 0.92rem;
+            letter-spacing: 0.8px;
+            display: inline-block;
+            box-shadow: 0 8px 20px rgba(197, 155, 82, 0.35);
+            border: none;
+            cursor: pointer;
+        }
 
-    <div class="container">
-        <div class="offer-banner">
-            <h3>💍 वेडिंग और पार्टी बुकिंग ओपन! 👰‍♀️</h3>
-            <p>Bridal, Sider और Party Makeup के लिए अपना स्लॉट आज ही बुक करें! (होम सर्विस उपलब्ध)</p>
-        </div>
+        .container { max-width: 900px; margin: 0 auto; padding: 20px 18px; }
+        .section-head { text-align: center; margin-bottom: 28px; }
+        .section-head h2 { font-size: 2rem; color: var(--dusty-dark); }
+        .section-head h2 span { color: var(--gold); font-style: italic; }
+        .gold-line { width: 55px; height: 3px; background: var(--gold); margin: 10px auto 0; border-radius: 2px; }
 
-        <div id="services" class="center-box">
-            <h2 class="section-title">हमारी मुख्य सेवाएं</h2>
-        </div>
-        <div class="services-grid">
-            <div class="card">
-                <h3>💄 HD & Bridal Makeup</h3>
-                <p>शादी, सगाई और रिसेप्शन के लिए लॉन्ग-लास्टिंग, वॉटरप्रूफ HD ब्राइडल मेकअप।</p>
-            </div>
-            <div class="card">
-                <h3>👰‍♀️ Sider & Party Makeup</h3>
-                <p>दुल्हन की बहनों, रिश्तेदारों और पार्टी फंक्शन के लिए नेचुरल और ग्लोइंग पार्टी मेकअप।</p>
-            </div>
-            <div class="card">
-                <h3>💇‍♀️ Hairstyles & Saree Draping</h3>
-                <p>लेटेस्ट ब्राइडल हेयरस्टाइल, हेयर कटिंग, स्मूदनिंग और परफेक्ट साड़ी/लहंगा ड्रेपिंग।</p>
-            </div>
-            <div class="card">
-                <h3>✨ Pre-Bridal & Facial Glow</h3>
-                <p>ब्राइडल ग्लो पैकेज, गोल्ड/डायमंड फेशियल, डी-टैन, क्लीन-अप, वैक्सिंग और थ्रेडिंग।</p>
-            </div>
-        </div>
+        .dark-section {
+            background: var(--dusty-dark);
+            padding: 45px 18px;
+            margin: 20px 0 40px;
+        }
+        .features-grid {
+            max-width: 880px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+        }
+        .feature-card {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(229, 198, 135, 0.25);
+            border-radius: 18px;
+            padding: 22px 14px;
+            text-align: center;
+            color: #f9eff0;
+        }
+        .feature-icon {
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #c59b52, #9e7634);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 14px;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+        }
+        .feature-card h3 {
+            color: var(--gold-light);
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+        }
+        .feature-card p {
+            font-size: 0.85rem;
+            color: #e4cfd3;
+            line-height: 1.5;
+        }
 
-        <div id="prices" class="center-box">
-            <h2 class="section-title">अनुमानित रेट लिस्ट</h2>
-        </div>
-        <div class="price-box">
-            <table>
-                <tr>
-                    <th>सर्विस (Service)</th>
-                    <th>विवरण (Details)</th>
-                    <th>शुल्क (Starting Price)</th>
-                </tr>
-                <tr>
-                    <td><strong>Bridal HD Makeup</strong></td>
-                    <td>मेकअप + हेयरस्टाइल + साड़ी/लहंगा ड्रेपिंग</td>
-                    <td class="price">₹5,000 से शुरू</td>
-                </tr>
-                <tr>
-                    <td><strong>Party / Sider Makeup</strong></td>
-                    <td>लाइट/HD मेकअप + बेसिक हेयरस्टाइल</td>
-                    <td class="price">₹1,200 से शुरू</td>
-                </tr>
-                <tr>
-                    <td><strong>Pre-Bridal Glow Package</strong></td>
-                    <td>फेशियल + वैक्सिंग + मेनीक्योर + पेडीक्योर</td>
-                    <td class="price">₹3,500 से शुरू</td>
-                </tr>
-                <tr>
-                    <td><strong>Facial & Clean-up</strong></td>
-                    <td>फ्रूट / गोल्ड / डायमंड / O3+ फेशियल</td>
-                    <td class="price">₹500 से शुरू</td>
-                </tr>
-                <tr>
-                    <td><strong>Hair Styling / Saree Draping</strong></td>
-                    <td>पार्टी हेयरस्टाइल या साड़ी ड्रेपिंग</td>
-                    <td class="price">₹300 से शुरू</td>
-                </tr>
-            </table>
-        </div>
+        .service-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 16px;
+            margin-bottom: 45px;
+        }
+        .s-card {
+            background: white;
+            border-radius: 18px;
+            padding: 24px;
+            box-shadow: 0 6px 20px rgba(158, 88, 101, 0.08);
+            border: 1px solid #f2e1e4;
+        }
+        .s-badge {
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
+            background: var(--dusty-soft);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 14px;
+        }
+        .s-card h3 { color: var(--dusty-dark); font-size: 1.25rem; margin-bottom: 6px; }
+        .s-price-tag {
+            display: inline-block;
+            background: #fdf3e1;
+            color: #9e7328;
+            font-weight: 700;
+            font-size: 0.82rem;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 10px;
+            border: 1px solid #ecd3a3;
+        }
+        .s-card p { font-size: 0.92rem; color: #5e3b42; }
 
-        <div id="booking" class="center-box">
-            <h2 class="section-title">ऑनलाइन बुकिंग करें</h2>
-        </div>
-        <div class="booking-box">
-            <div class="form-group">
-                <label>आपका नाम (Your Name):</label>
-                <input type="text" id="custName" placeholder="अपना नाम लिखें">
-            </div>
-            <div class="form-group">
-                <label>सर्विस चुनें (Select Service):</label>
-                <select id="custService">
-                    <option value="Bridal HD Makeup">Bridal HD Makeup</option>
-                    <option value="Party / Sider Makeup">Party / Sider Makeup</option>
-                    <option value="Pre-Bridal Package">Pre-Bridal Package</option>
-                    <option value="Facial / Skin Care">Facial / Skin Care</option>
-                    <option value="Hairstyle / Saree Draping">Hairstyle / Saree Draping</option>
-                    <option value="Home Service Booking">Home Service Booking</option>
-                </select>
-            </div>
-            <div class="form-group">
-                <label>बुकिंग की तारीख (Date):</label>
-                <input type="date" id="custDate">
-            </div>
-            <button onclick="sendWhatsApp()" class="btn btn-whatsapp" style="width: 100%; font-size: 1.05rem;">💬 WhatsApp पर बुकिंग भेजें</button>
-        </div>
-
-        <div id="contact" class="contact-box">
-            <h2 class="section-title">संपर्क करें और पता</h2>
-            <p><strong>📍 पता:</strong> Heer Beauty Place, Bank of Baroda के ऊपर, Genji Bus Stand, Dungarpur (Raj.)</p>
-            <p><strong>🕒 समय:</strong> सुबह 10:00 बजे से शाम 8:00 बजे तक</p>
-            <p><strong>🏠 होम सर्विस:</strong> शादी और पार्टी बुकिंग के लिए उपलब्ध</p>
-            <div class="btn-group">
-                <a href="https://google.com" class="btn btn-call" target="_blank">🗺️ Google Map लोकेशन</a>
-                <a id="waBottom" href="#" class="btn btn-whatsapp" target="_blank">💬 WhatsApp मैसेज करें</a>
-            </div>
-        </div>
-    </div>
-
-    <footer>
-        <p>© 2026 Heer Beauty Place, Genji (Dungarpur) | All Rights Reserved</p>
-    </footer>
-
-    <script>
+        .trans-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+            margin-bottom: 45px;
+        }
+        .trans-card {
+            border-radius: 18px;
+            padding: 20px 16px;
+            color: white;
+            position: relative;
+            min-height: 190px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 8px 20px rgba(74, 37, 45, 0.14);
+        }
+        .t-rose { background: linear-gradient(160deg, #dfb4bc 0%, #7c3f4c 100%); }
+        .t-gold { background: linear-gradient(160deg, #e5cfa8 0%, #6e4e3a 100%); }
+        .t-mauve { background: linear-gradient(160deg, #d7b2bd 0%, #5c2e3b 100%); }
+        .t-plum { background: linear-gradient(160deg, #cfa5b0 0%, #4a252d 100%); }
+        .t-pill {
+            background: rgba(197, 155, 82, 0.85);
+            color: white;
+            font-size: 0.68rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+            align-self: flex-start;
+            letter-spacing: 0.8px;
+        }
