@@ -12,7 +12,9 @@ nav { background: #fff; padding: 14px 16px; display: flex; justify-content: spac
 .logo { font-family: Georgia, serif; font-size: 20px; font-weight: bold; color: #8c4855; text-decoration: none; }
 .nav-btn { background: #c59b52; color: #fff; text-decoration: none; padding: 7px 14px; border-radius: 20px; font-size: 12px; font-weight: bold; }
 .hero { background: linear-gradient(135deg, #f7e4e7 0%, #fdf9fa 100%); padding: 36px 18px; text-align: center; border-bottom: 3px solid #c59b52; }
-.round-badge { width: 195px; height: 195px; margin: 0 auto 20px; border-radius: 50%; background: radial-gradient(circle, #fffdf9 50%, #f7e2e6 100%); border: 3px solid #c59b52; display: flex; flex-direction: column; justify-content: center; align-items: center; box-shadow: 0 10px 28px rgba(74, 35, 43, 0.2), inset 0 0 0 5px #ffffff, inset 0 0 0 6px #e3c284; padding: 12px; }
+.logo-frame { width: 215px; height: 215px; margin: 0 auto 16px; border-radius: 50%; overflow: hidden; border: 4px solid #c59b52; box-shadow: 0 10px 28px rgba(74, 35, 43, 0.28); background: #1a1512; }
+.logo-frame img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.88); display: block; }
+.artist-tag { font-family: Georgia, serif; font-style: italic; font-size: 16px; color: #9c6f24; font-weight: bold; margin-bottom: 8px; }
 .hero h1 { font-family: Georgia, serif; font-size: 26px; color: #4a232b; margin-bottom: 8px; }
 .hero h1 span { color: #b6893e; font-style: italic; }
 .hero-loc { font-size: 13px; font-weight: bold; color: #8c4855; margin-bottom: 10px; }
@@ -60,14 +62,10 @@ footer { background: #36171d; color: #ebd5d8; text-align: center; padding: 24px 
     <a href="#booking" class="nav-btn">Book Now</a>
 </nav>
 <section class="hero">
-    <div class="round-badge">
-        <div style="color: #c59b52; font-size: 13px; letter-spacing: 3px; margin-bottom: 2px;">✦ ♛ ✦</div>
-        <div style="font-family: Georgia, serif; font-size: 22px; font-weight: bold; color: #4a232b; letter-spacing: 2px; line-height: 1.1;">HBP</div>
-        <div style="width: 45px; height: 1px; background: #c59b52; margin: 5px auto;"></div>
-        <h2 style="font-family: Georgia, serif; font-size: 14px; color: #4a232b; letter-spacing: 1.2px; text-transform: uppercase; margin: 0;">Heer Beauty Place</h2>
-        <p style="font-family: Georgia, serif; font-style: italic; font-size: 13px; color: #b08236; margin-top: 4px; font-weight: bold;">Himani Kalal</p>
-        <p style="font-size: 10px; color: #8c4855; letter-spacing: 2px; text-transform: uppercase; margin-top: 2px;">GENJI</p>
+    <div class="logo-frame">
+        <img src="Screenshot_2026-11-18-14-02-46-94_99c04817c0de5652397fc8b56c3b3817.jpg" alt="Heer Beauty Place Logo">
     </div>
+    <div class="artist-tag">✦ By Himani Kalal ✦</div>
     <h1>Luxury Bridal & <span>Beauty Studio</span></h1>
     <div class="hero-loc">📍 Above Bank of Baroda, Genji, Dungarpur - 314404</div>
     <p class="hero-text">Enhancing your natural beauty with Waterproof HD Bridal Makeup, Luxury Hair Spa, Keratin, Smoothening, and Trendy Nail Art.</p>
@@ -173,5 +171,4 @@ function bookNow() {
 }
 </script>
 </body>
-        </html>
-        
+</html>
