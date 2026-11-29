@@ -144,29 +144,29 @@ footer { background: #36171d; color: #ebd5d8; text-align: center; padding: 24px 
     <div class="loc-card">
         <h3>📍 Visit Heer Beauty Place</h3>
         <p>Above Bank of Baroda, Genji, Dungarpur, Rajasthan – 314404<br><strong>📞 Call / WhatsApp: +91 9079782825</strong></p>
+     <div class="loc-card">
+        <h3>📍 Location</h3>
+        <p>Above Bank of Baroda, Genji, Dungarpur<br>Rajasthan – 314404<br><strong>📞 Call / WhatsApp: +91 9079782825</strong></p>
         <div class="cta-row">
             <a href="https://instagram.com" class="btn-call" target="_blank">📸 Instagram</a>
-            <a id="mapBtn" href="#" class="btn-wa" target="_blank">🗺️ Google Map</a>
+            <a id="mapBtn" href="#" class="btn-wa" target="_blank">🗺️ Open in Maps</a>
         </div>
     </div>
-    <div class="map-box">
-        <iframe id="liveMap" width="100%" height="260" style="border:0; display:block;" loading="lazy"></iframe>
+    <div style="border-radius: 18px; overflow: hidden; border: 2px solid #e5ccd1; box-shadow: 0 6px 20px rgba(0,0,0,0.08); margin-bottom: 24px; background: #eee;">
+        <iframe id="gMapBox" width="100%" height="280" style="border:0; display:block;" loading="lazy"></iframe>
     </div>
 </div>
 <footer>
     <p><strong>✨ HEER BEAUTY PLACE — BY HIMANI KALAL ✨</strong></p>
-    <p>Genji, Dungarpur, Rajasthan (314404) • Call: 9079782825</p>
-    <p style="margin-top:6px; font-size:11px; opacity:0.8;">7+ Years Experience • 1,000+ Happy Brides</p>
+    <p>Enhancing Your Natural Beauty — Certified Makeup Artist</p>
+    <p style="margin-top:4px;">Above Bank of Baroda, Genji, Dungarpur, Rajasthan (314404)</p>
 </footer>
-<a id="waFloat" href="#" class="wa-float" target="_blank">💬</a>
+<a href="https://wa.me" class="wa-float" target="_blank">💬</a>
 <script>
-var q = "?" + "q=Genji,Dungarpur,Rajasthan,314404";
-var waMsg = "?" + "text=" + encodeURIComponent("Hello Heer Beauty Place, I want to book an appointment.");
-    document.getElementById("mapBtn").href = "https://google.com";
-document.getElementById("liveMap").src = "https://openstreetmap.org";
-    
-    document.getElementById("waTop").href = "https://wa.me" + waMsg;
-document.getElementById("waFloat").href = "https://wa.me" + waMsg;
+var mapUrl = ["https://maps", ".google", ".com/maps", "?q=Genji,+Dungarpur,+Rajasthan+314404", "&t=&z=14&ie=UTF8&iwloc=&output=embed"].join("");
+var openUrl = ["https://maps", ".google", ".com/", "?q=Genji,+Dungarpur,+Rajasthan+314404"].join("");
+document.getElementById("gMapBox").src = mapUrl;
+document.getElementById("mapBtn").href = openUrl;
 function bookNow() {
     var n = document.getElementById("bName").value;
     var p = document.getElementById("bPhone").value;
@@ -174,7 +174,8 @@ function bookNow() {
     var d = document.getElementById("bDate").value;
     if(n === "") { alert("Please enter your name"); return; }
     var msg = "Hello Heer Beauty Place! Name: " + n + " | Mobile: " + p + " | Service: " + s + " | Date: " + d;
-    window.open("https://wa.me" + "?" + "text=" + encodeURIComponent(msg), "_blank");
+    var waLink = ["https://wa", ".me/919079782825", "?text="].join("") + encodeURIComponent(msg);
+    window.open(waLink, "_blank");
 }
 </script>
 </body>
