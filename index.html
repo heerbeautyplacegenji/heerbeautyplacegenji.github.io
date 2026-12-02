@@ -150,7 +150,7 @@ footer { background: #36171d; color: #ebd5d8; text-align: center; padding: 24px 
         </div>
     </div>
     <div class="map-box">
-        <iframe src="https://google.com" width="100%" height="260" style="border:0; display:block;" loading="lazy"></iframe>
+      <iframe id="liveMap" width="100%" height="260" style="border:0; display:block;" loading="lazy"></iframe>      
     </div>
 </div>
 <footer>
@@ -167,7 +167,9 @@ var waBase = "https://api.whatsapp" + ".com/send?phone=" + myPhone + "&text=";
 var waDefaultMsg = encodeURIComponent("Hello Heer Beauty Place, I want to book an appointment.");
 
 document.getElementById("instaBtn").href = "https://www.instagram" + ".com/" + myInsta + "/";
-document.getElementById("mapBtn").href = "https://www.google" + ".com/search?q=Heer+beauty+place+Genji+Salampura";
+document.getElementById("mapBtn").href = "https://maps.google" + ".com/maps?cid=6459892427942953442";
+document.getElementById("liveMap").src = "https://maps.google" + ".com/maps?q=Heer+beauty+place+Genji+Salampura&t=&z=16&ie=UTF8&iwloc=&output=embed";
+
 document.getElementById("waTop").href = waBase + waDefaultMsg;
 document.getElementById("waFloat").href = waBase + waDefaultMsg;
 
