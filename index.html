@@ -301,16 +301,20 @@ function bookNow() {
     <!-- Direct Heer Beauty Place Google Page Button -->
     <div style="margin-top: 15px;">
       <p style="color: #666; font-size: 14px; margin-bottom: 8px;">हमारे Google बिज़नेस पेज पर जाने या रेटिंग देने के लिए नीचे दबाएं:</p>
-      <a href="https://google.com" target="_blank" style="display: inline-block; background-color: #4285F4; color: #ffffff; text-decoration: none; padding: 12px 22px; border-radius: 8px; font-weight: bold; font-size: 14px;">
+          <button onclick="openMyGoogle()" style="background-color: #4285F4; color: #ffffff; border: none; padding: 12px 22px; border-radius: 8px; font-weight: bold; font-size: 14px; cursor: pointer;">
         ⭐ Heer Beauty Place (Google Reviews) खोलें
-      </a>
+      </button>
     </div>
-
   </div>
 </section>
 
 <script>
+  function openMyGoogle() {
+    var link = "https://www.google" + ".com/search?q=Heer+beauty+place+Genji+Salampura";
+    window.open(link, "_blank");
+  }
   // SEO Title & Meta Description Auto-Set
+    
   document.title = "Heer Beauty Place Genji | Branded & Waterproof Bridal Makeup";
   var metaDesc = document.createElement('meta');
   metaDesc.name = "description";
