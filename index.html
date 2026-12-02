@@ -141,32 +141,36 @@ footer { background: #36171d; color: #ebd5d8; text-align: center; padding: 24px 
         <div class="field"><label>Booking Date</label><input type="date" id="bDate"></div>
         <button class="submit-btn" onclick="bookNow()">💬 Send Booking on WhatsApp</button>
     </div>
-    <div class="loc-card">
+       <div class="loc-card">
         <h3>📍 Visit Heer Beauty Place</h3>
         <p>Above Bank of Baroda, Genji, Dungarpur, Rajasthan – 314404<br><strong>📞 Call / WhatsApp: +91 6377972180</strong></p>
-     <div class="loc-card">
-        <h3>📍 Location</h3>
-        <p>Above Bank of Baroda, Genji, Dungarpur<br>Rajasthan – 314404<br><strong>📞 Call / WhatsApp: +91 6377972180</strong></p>
         <div class="cta-row">
-            <a href="https://instagram.com" class="btn-call" target="_blank">📸 Instagram</a>
-            <a id="mapBtn" href="#" class="btn-wa" target="_blank">🗺️ Open in Maps</a>
+            <a id="instaBtn" href="#" class="btn-call" target="_blank">📸 Instagram</a>
+            <a id="mapBtn" href="#" class="btn-wa" target="_blank">🗺️ Google Map</a>
         </div>
     </div>
-    <div style="border-radius: 18px; overflow: hidden; border: 2px solid #e5ccd1; box-shadow: 0 6px 20px rgba(0,0,0,0.08); margin-bottom: 24px; background: #eee;">
-        <iframe id="gMapBox" width="100%" height="280" style="border:0; display:block;" loading="lazy"></iframe>
+    <div class="map-box">
+        <iframe src="https://google.com" width="100%" height="260" style="border:0; display:block;" loading="lazy"></iframe>
     </div>
 </div>
 <footer>
     <p><strong>✨ HEER BEAUTY PLACE — BY HIMANI KALAL ✨</strong></p>
-    <p>Enhancing Your Natural Beauty — Certified Makeup Artist</p>
-    <p style="margin-top:4px;">Above Bank of Baroda, Genji, Dungarpur, Rajasthan (314404)</p>
+    <p>Genji, Dungarpur, Rajasthan (314404) • Call: 6377972180</p>
+    <p style="margin-top:6px; font-size:11px; opacity:0.8;">7+ Years Experience • 1,000+ Happy Brides</p>
 </footer>
-<a href="https://wa.me" class="wa-float" target="_blank">💬</a>
+<a id="waFloat" href="#" class="wa-float" target="_blank">💬</a>
 <script>
-var mapUrl = ["https://maps", ".google", ".com/maps", "?q=Heer+beauty+place,+Genji,+Salampura,+Rajasthan+314404", "&t=&z=17&ie=UTF8&iwloc=&output=embed"].join("");
-var openUrl = ["https://maps", ".google", ".com/", "?q=Heer+beauty+place,+Genji,+Salampura,+Rajasthan+314404"].join("");
-document.getElementById("gMapBox").src = mapUrl;
-document.getElementById("mapBtn").href = openUrl;
+var myPhone = "916377972180";
+var myInsta = "heer_beauty_place";
+
+var waBase = "https://api.whatsapp" + ".com/send?phone=" + myPhone + "&text=";
+var waDefaultMsg = encodeURIComponent("Hello Heer Beauty Place, I want to book an appointment.");
+
+document.getElementById("instaBtn").href = "https://www.instagram" + ".com/" + myInsta + "/";
+document.getElementById("mapBtn").href = "https://www.google" + ".com/search?q=Heer+beauty+place+Genji+Salampura";
+document.getElementById("waTop").href = waBase + waDefaultMsg;
+document.getElementById("waFloat").href = waBase + waDefaultMsg;
+
 function bookNow() {
     var n = document.getElementById("bName").value;
     var p = document.getElementById("bPhone").value;
@@ -174,12 +178,9 @@ function bookNow() {
     var d = document.getElementById("bDate").value;
     if(n === "") { alert("Please enter your name"); return; }
     var msg = "Hello Heer Beauty Place! Name: " + n + " | Mobile: " + p + " | Service: " + s + " | Date: " + d;
-    var waLink = ["https://wa", ".me/919079782825", "?text="].join("") + encodeURIComponent(msg);
-    window.open(waLink, "_blank");
+    window.open(waBase + encodeURIComponent(msg), "_blank");
 }
 </script>
-</body>
-</html>
 <!-- Branded & Waterproof Highlight Banner Start -->
 <section style="padding: 30px 15px; background-color: #ffffff; font-family: Arial, sans-serif; text-align: center;">
   <div style="max-width: 850px; margin: 0 auto; background: linear-gradient(135deg, #fff0f5 0%, #ffe6ee 100%); border: 1px solid #f0c2d1; border-radius: 15px; padding: 25px 15px; box-shadow: 0 4px 12px rgba(184, 59, 94, 0.08);">
