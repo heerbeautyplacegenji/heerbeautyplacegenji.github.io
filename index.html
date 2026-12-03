@@ -377,37 +377,35 @@ function openFullPhoto(src) {
     <div style="background: #ffffff; padding: 25px 20px; border-radius: 15px; border: 1px solid #f0d9e0; max-width: 480px; margin: 0 auto 25px auto; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
       <h3 style="color: #b83b5e; margin: 0 0 12px 0; font-size: 19px;">यहीं अपना Review लिखें (बिना लॉग-इन के)</h3>
       
-      <input type="text" id="reviewer-name" placeholder="आपका नाम (Your Name)" style="width: 92%; padding: 10px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 8px; font-size: 14px;">
-      
-      <select id="reviewer-stars" style="width: 96%; padding: 10px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 8px; font-size: 14px; color: #333;">
-        <option value="★★★★★">★★★★★ (5 Star - बहुत बढ़िया)</option>
-        <option value="★★★★☆">★★★★☆ (4 Star - अच्छा)</option>
-        <option value="★★★☆☆">★★★☆☆ (3 Star - ठीक)</option>
-      </select>
-      
-      <textarea id="reviewer-text" rows="3" placeholder="हमारी सर्विस के बारे में कुछ लिखें..." style="width: 92%; padding: 10px; margin-bottom: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 14px; font-family: Arial, sans-serif;"></textarea>
-      
-      <button onclick="addNewReview()" style="background-color: #b83b5e; color: #ffffff; border: none; padding: 12px 28px; border-radius: 8px; font-weight: bold; font-size: 15px; cursor: pointer; width: 96%;">
-        ✨ Review सबमिट करें
-      </button>
-    </div>
+  // Add Review Function (Works inside Instagram too)
+  function addNewReview() {
+    var name = document.getElementById("reviewer-name").value.trim();
+    var stars = document.getElementById("reviewer-stars").value;
+    var text = document.getElementById("reviewer-text").value.trim();
 
-    <!-- Direct Heer Beauty Place Google Page Button -->
-    <div style="margin-top: 15px;">
-      <p style="color: #666; font-size: 14px; margin-bottom: 8px;">हमारे Google बिज़नेस पेज पर जाने या रेटिंग देने के लिए नीचे दबाएं:</p>
-          <button onclick="openMyGoogle()" style="background-color: #4285F4; color: #ffffff; border: none; padding: 12px 22px; border-radius: 8px; font-weight: bold; font-size: 14px; cursor: pointer;">
-        ⭐ Heer Beauty Place (Google Reviews) खोलें
-      </button>
-    </div>
-  </div>
-</section>
+    if (name === "" || text === "") {
+      alert("कृपया अपना नाम और रिव्यू जरूर लिखें!");
+      return;
+    }
 
-<script>
-  function openMyGoogle() {
-    var link = "https://g.page" + "/r/CeKBxu7vJaZZEBM/review";
-    window.open(link, "_blank");
+    var reviewsList = document.getElementById("reviews-list");
+    var newCard = document.createElement("div");
+    newCard.style.cssText = "background: #ffffff; border: 1px solid #b83b5e; border-radius: 12px; padding: 18px; width: 250px; text-align: left; box-shadow: 0 4px 8px rgba(184, 59, 94, 0.15);";
+    
+    newCard.innerHTML = '<div style="color: #fbbc04; font-size: 16px; margin-bottom: 8px;">' + stars + '</div>' +
+                        '<p style="color: #333; font-size: 14px; line-height: 1.4; margin: 0 0 10px 0;">"' + text + '"</p>' +
+                        '<span style="color: #b83b5e; font-size: 12px; font-weight: bold;">— ' + name + ' (New)</span>';
+
+    reviewsList.prepend(newCard);
+
+    document.getElementById("reviewer-name").value = "";
+    document.getElementById("reviewer-text").value = "";
+
+    alert("धन्यवाद " + name + "! आपका रिव्यू जुड़ गया है। अब यह WhatsApp पर भेजा जा रहा है।");
+    var whatsappMsg = "New Website Review for Heer Beauty Place:%0AName: " + encodeURIComponent(name) + "%0ARating: " + encodeURIComponent(stars) + "%0AReview: " + encodeURIComponent(text);
+    window.location.href = "https://api.whatsapp" + ".com/send?phone=916377972180&text=" + whatsappMsg;
   }
-  // SEO Title & Meta Description Auto-Set
+        
     
   document.title = "Heer Beauty Place Genji | Branded & Waterproof Bridal Makeup";
   var metaDesc = document.createElement('meta');
